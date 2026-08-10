@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Character Card</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="page">
+
+    <!-- =====================================================
+         PDF PAGE 1
+         PORTRAIT + BASIC INFORMATION + PERSONALITY
+    ====================================================== -->
+
+    <div class="print-page print-page-1">
+
+        <!-- HEADER -->
+
+        <header class="hero">
+
+            <div class="blood-symbol">✦</div>
+
+            <h1>CHARACTER CARD</h1>
+
+            <p>
+                CONFIDENTIAL • CLASSIFIED • DO NOT DISTRIBUTE
+            </p>
+
+        </header>
+
+
+        <!-- CHARACTER PORTRAIT -->
+
+        <section class="card photo-section">
+
+            <h2>🩸 CHARACTER PORTRAIT</h2>
+
+            <div class="photo-area">
+
+                <div class="photo-preview">
+
+                    <span id="photoPlaceholder">
+                        🖼️
+                        <br>
+                        <small>NO IMAGE</small>
+                    </span>
+
+                    <img
+                        id="characterImage"
+                        src=""
+                        alt="Character Preview"
+                    >
+
+                </div>
+
+
+                <div class="photo-controls">
+
+                    <label class="upload-button">
+
+                        📁 UPLOAD CHARACTER
+
+                        <input
+                            type="file"
+                            id="imageUpload"
+                            accept="image/*"
+                        >
+
+                    </label>
+
+
+                    <button
+                        type="button"
+                        class="secondary-button"
+                        id="removeImage"
+                    >
+                        ✕ REMOVE IMAGE
+                    </button>
+
+                    <p>
+                        PNG, JPG, JPEG or WEBP
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BASIC INFORMATION -->
+
+        <section class="card">
+
+            <h2>🩸 BASIC INFORMATION</h2>
+
+            <div class="grid">
+
+                <div class="field">
+                    <label>NAME</label>
+
+                    <input
+                        id="name"
+                        type="text"
+                        placeholder="Character name"
+                    >
+                </div>
+
+
+                <div class="field">
+                    <label>ALIAS</label>
+
+                    <input
+                        id="alias"
+                        type="text"
+                        placeholder="Known as..."
+                    >
+                </div>
+
+
+                <div class="field">
+                    <label>AGE</label>
+
+                    <input
+                        id="age"
+                        type="number"
+                        placeholder="Age"
+                    >
+                </div>
+
+
+                <div class="field">
+                    <label>PRONOUNS</label>
+
+                    <input
+                        id="pronouns"
+                        type="text"
+                        placeholder="They / Them"
+                    >
+                </div>
+
+
+                <div class="field">
+                    <label>SPECIES</label>
+
+                    <input
+                        id="species"
+                        type="text"
+                        placeholder="Human / Demon / Vampire..."
+                    >
+                </div>
+
+
+                <div class="field">
+                    <label>OCCUPATION</label>
+
+                    <input
+                        id="occupation"
+                        type="text"
+                        placeholder="Occupation"
+                    >
+                </div>
+
+
+                <div class="field full">
+
+                    <label>ALIGNMENT</label>
+
+                    <select id="alignment">
+
+                        <option value="">
+                            Select alignment...
+                        </option>
+
+                        <option>Lawful Good</option>
+                        <option>Neutral Good</option>
+                        <option>Chaotic Good</option>
+
+                        <option>Lawful Neutral</option>
+                        <option>True Neutral</option>
+                        <option>Chaotic Neutral</option>
+
+                        <option>Lawful Evil</option>
+                        <option>Neutral Evil</option>
+                        <option>Chaotic Evil</option>
+
+                        <option>Unknown</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PERSONALITY -->
+
+        <section class="card">
+
+            <h2>🕯️ PERSONALITY</h2>
+
+            <div class="grid">
+
+                <div class="field full">
+
+                    <label>PERSONALITY</label>
+
+                    <textarea
+                        id="personality"
+                        placeholder="Describe their personality..."
+                    ></textarea>
+
+                </div>
+
+
+                <div class="field">
+
+                    <label>MBTI</label>
+
+                    <input
+                        id="mbti"
+                        placeholder="INTJ"
+                    >
+
+                </div>
+
+
+                <div class="field">
+
+                    <label>BIGGEST STRENGTH</label>
+
+                    <input
+                        id="strength"
+                        placeholder="Their greatest strength..."
+                    >
+
+                </div>
+
+
+                <div class="field">
+
+                    <label>BIGGEST WEAKNESS</label>
+
+                    <input
+                        id="weakness"
+                        placeholder="Their fatal flaw..."
+                    >
+
+                </div>
+
+
+                <div class="field">
+
+                    <label>UNHINGED HABIT</label>
+
+                    <input
+                        id="habit"
+                        placeholder="They always..."
+                    >
+
+                </div>
+
+
+                <div class="field full">
+
+                    <label>BIGGEST FEAR</label>
+
+                    <input
+                        id="fear"
+                        placeholder="What terrifies them?"
+                    >
+
+                </div>
+
+
+                <div class="field full">
+
+                    <label>SECRET OBSESSION</label>
+
+                    <input
+                        id="obsession"
+                        placeholder="Something nobody knows..."
+                    >
+
+                </div>
+
+
+                <div class="field full">
+
+                    <label>
+                        ONE THING THEY'D NEVER ADMIT
+                    </label>
+
+                    <textarea
+                        id="neverAdmit"
+                        placeholder="Their deepest secret..."
+                    ></textarea>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <!-- =====================================================
+         PDF PAGE 2
+         DARK SIDE + CHAOS STATS + RELATIONSHIPS
+    ====================================================== -->
+
+    <div class="print-page print-page-2">
+
+        <!-- DARK SIDE -->
+
+        <section class="card">
+
+            <h2>☠️ THE DARK SIDE</h2>
+
+            <div class="grid">
+
+                <div class="field full">
+
+                    <label>DARKEST SECRET</label>
+
+                    <textarea
+                        id="darkSecret"
+                        placeholder="Nobody knows..."
+                    ></textarea>
+
+                </div>
+
+
+                <div class="field full">
+
+                    <label>WORST THING THEY'VE DONE</label>
+
+                    <textarea
+                        id="worstThing"
+                        placeholder="Their worst deed..."
+                    ></textarea>
+
+                </div>
+
+
+                <div class="field">
+
+                    <label>WHAT MAKES THEM SNAP?</label>
+
+                    <input
+                        id="snap"
+                        placeholder="Their trigger..."
+                    >
+
+                </div>
+
+
+                <div class="field">
+
+                    <label>WHAT WOULD BREAK THEM?</label>
+
+                    <input
+                        id="break"
+                        placeholder="Their breaking point..."
+                    >
+
+                </div>
+
+
+                <div class="field">
+
+                    <label>WHO DO THEY TRUST?</label>
+
+                    <input
+                        id="trust"
+                        placeholder="Name..."
+                    >
+
+                </div>
+
+
+                <div class="field">
+
+                    <label>WHO DO THEY HATE?</label>
+
+                    <input
+                        id="hate"
+                        placeholder="Name..."
+                    >
+
+                </div>
+
+
+                <div class="field full">
+
+                    <label>BIGGEST REGRET</label>
+
+                    <textarea
+                        id="regret"
+                        placeholder="The one thing they wish they could change..."
+                    ></textarea>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CHAOS STATS -->
+
+        <section class="card">
+
+            <h2>⚔️ CHAOS STATS</h2>
+
+
+            <div class="stat">
+
+                <div class="stat-top">
+                    <span>SANITY</span>
+                    <span id="sanityValue">70%</span>
+                </div>
+
+                <input
+                    type="range"
+                    id="sanity"
+                    min="0"
+                    max="100"
+                    value="70"
+                >
+
+            </div>
+
+
+            <div class="stat">
+
+                <div class="stat-top">
+                    <span>MORALITY</span>
+                    <span id="moralityValue">40%</span>
+                </div>
+
+                <input
+                    type="range"
+                    id="morality"
+                    min="0"
+                    max="100"
+                    value="40"
+                >
+
+            </div>
+
+
+            <div class="stat">
+
+                <div class="stat-top">
+                    <span>PATIENCE</span>
+                    <span id="patienceValue">20%</span>
+                </div>
+
+                <input
+                    type="range"
+                    id="patience"
+                    min="0"
+                    max="100"
+                    value="20"
+                >
+
+            </div>
+
+
+            <div class="stat">
+
+                <div class="stat-top">
+                    <span>CHARISMA</span>
+                    <span id="charismaValue">90%</span>
+                </div>
+
+                <input
+                    type="range"
+                    id="charisma"
+                    min="0"
+                    max="100"
+                    value="90"
+                >
+
+            </div>
+
+
+            <div class="stat">
+
+                <div class="stat-top">
+                    <span>VIOLENCE</span>
+                    <span id="violenceValue">60%</span>
+                </div>
+
+                <input
+                    type="range"
+                    id="violence"
+                    min="0"
+                    max="100"
+                    value="60"
+                >
+
+            </div>
+
+
+            <div class="stat">
+
+                <div class="stat-top">
+                    <span>DELUSION</span>
+                    <span id="delusionValue">100%</span>
+                </div>
+
+                <input
+                    type="range"
+                    id="delusion"
+                    min="0"
+                    max="100"
+                    value="100"
+                >
+
+            </div>
+
+        </section>
+
+
+        <!-- RELATIONSHIPS -->
+
+        <section class="card">
+
+            <h2>🕸️ RELATIONSHIPS</h2>
+
+
+            <div class="relationship">
+
+                <span>💘 CRUSH</span>
+
+                <input
+                    id="crush"
+                    placeholder="Who?"
+                >
+
+            </div>
+
+
+            <div class="relationship">
+
+                <span>💀 ENEMY</span>
+
+                <input
+                    id="enemy"
+                    placeholder="Who?"
+                >
+
+            </div>
+
+
+            <div class="relationship">
+
+                <span>🤝 BESTIE</span>
+
+                <input
+                    id="bestie"
+                    placeholder="Who?"
+                >
+
+            </div>
+
+
+            <div class="relationship">
+
+                <span>🩸 RIVAL</span>
+
+                <input
+                    id="rival"
+                    placeholder="Who?"
+                >
+
+            </div>
+
+
+            <div class="relationship">
+
+                <span>👀 SECRETLY LIKES</span>
+
+                <input
+                    id="secretLike"
+                    placeholder="Who?"
+                >
+
+            </div>
+
+
+            <div class="relationship">
+
+                <span>🚩 WOULD DATE</span>
+
+                <input
+                    id="wouldDate"
+                    placeholder="Who?"
+                >
+
+            </div>
+
+
+            <div class="relationship">
+
+                <span>🔪 WOULD BETRAY</span>
+
+                <input
+                    id="betray"
+                    placeholder="Who?"
+                >
+
+            </div>
+
+        </section>
+
+    </div>
+        </section>
+
+        <!-- SERVER CHAOS -->
+        <section class="card server-chaos">
+
+            <h2>🎭 SERVER CHAOS</h2>
+
+            <p class="subtext">
+                CHECK EVERYTHING THAT APPLIES
+            </p>
+
+            <div class="checkbox-grid">
+
+                <label class="check">
+                    <input type="checkbox" id="chaos1" value="Start drama for entertainment">
+                    <span>Start drama for entertainment</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos2" value="Accidentally start a cult">
+                    <span>Accidentally start a cult</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos3" value="Disappear without explanation">
+                    <span>Disappear without explanation</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos4" value="Get banned from somewhere">
+                    <span>Get banned from somewhere</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos5" value="Fall in love first">
+                    <span>Fall in love first</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos6" value="Fall in love with the wrong person">
+                    <span>Fall in love with the wrong person</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos7" value="Leave everyone on read">
+                    <span>Leave everyone on read</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos8" value="Start an argument at 3 AM">
+                    <span>Start an argument at 3 AM</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos9" value="Send a message then delete it">
+                    <span>Send a message then delete it</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos10" value="Know everyone's secrets">
+                    <span>Know everyone's secrets</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos11" value="Expose someone accidentally">
+                    <span>Expose someone accidentally</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos12" value="Become everyone's therapist">
+                    <span>Become everyone's therapist</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos13" value="Give terrible relationship advice">
+                    <span>Give terrible relationship advice</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos14" value="Be the server's biggest menace">
+                    <span>Be the server's biggest menace</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos15" value="Make an inside joke nobody understands">
+                    <span>Make an inside joke nobody understands</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos16" value="Start a fake rumor">
+                    <span>Start a fake rumor</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos17" value="Get caught lying">
+                    <span>Get caught lying</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos18" value="Flirt with everyone">
+                    <span>Flirt with everyone</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos19" value="Become someone's sworn enemy">
+                    <span>Become someone's sworn enemy</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos20" value="Win an argument they started">
+                    <span>Win an argument they started</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos21" value="Send cursed memes at midnight">
+                    <span>Send cursed memes at midnight</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos22" value="Change their nickname constantly">
+                    <span>Change their nickname constantly</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos23" value="Start chaos then disappear">
+                    <span>Start chaos then disappear</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos24" value="Know something they shouldn't">
+                    <span>Know something they shouldn't</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos25" value="Accidentally leak server lore">
+                    <span>Accidentally leak server lore</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos26" value="Make everyone question their sanity">
+                    <span>Make everyone question their sanity</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos27" value="Have beef with an NPC">
+                    <span>Have beef with an NPC</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos28" value="Turn a joke into serious lore">
+                    <span>Turn a joke into serious lore</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos29" value="Be online at the worst possible time">
+                    <span>Be online at the worst possible time</span>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" id="chaos30" value="Become the main character">
+                    <span>Become the main character</span>
+                </label>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINAL VERDICT -->
+
+        <section class="card verdict-section">
+
+            <h2>☾ FINAL VERDICT</h2>
+
+
+            <div class="threat-box">
+
+                <div class="threat-header">
+
+                    <span>☠️ THREAT LEVEL</span>
+
+                    <strong id="threatValue">
+                        50%
+                    </strong>
+
+                </div>
+
+
+                <input
+                    type="range"
+                    id="threatLevel"
+                    min="0"
+                    max="100"
+                    value="50"
+                >
+
+
+                <div class="threat-labels">
+
+                    <span>HARMLESS</span>
+
+                    <span>QUESTIONABLE</span>
+
+                    <span>MENACE</span>
+
+                    <span>ABSOLUTE THREAT</span>
+
+                </div>
+
+            </div>
+
+
+            <div class="verdict-questions">
+
+                <div>
+
+                    <span>
+                        Would survive their own decisions?
+                    </span>
+
+                    <select id="surviveDecisions">
+
+                        <option>YES</option>
+                        <option>NO</option>
+                        <option>BARELY</option>
+                        <option>GOD HELP THEM</option>
+
+                    </select>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        Would survive the server?
+                    </span>
+
+                    <select id="surviveServer">
+
+                        <option>YES</option>
+                        <option>NO</option>
+                        <option>PROBABLY</option>
+                        <option>ABSOLUTELY NOT</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <!-- =====================================================
+         ACTIONS
+         HIDDEN WHEN PRINTING
+    ====================================================== -->
+
+    <div class="actions">
+
+        <button
+            class="generate-button"
+            id="generateButton"
+        >
+            🩸 GENERATE CARD
+        </button>
+
+
+        <button
+            class="reset-button"
+            id="resetButton"
+        >
+            ↻ RESET
+        </button>
+
+
+        <button
+            class="print-button"
+            id="printButton"
+        >
+            🖨️ PRINT / SAVE PDF
+        </button>
+
+    </div>
+
+
+    <!-- =====================================================
+         PDF PAGE 4
+         GENERATED CHARACTER CARD
+    ====================================================== -->
+
+    <div class="print-page print-page-4">
+
+        <section
+            class="generated-card"
+            id="generatedCard"
+        >
+
+            <div class="generated-photo">
+
+                <img
+                    id="generatedImage"
+                    src=""
+                    alt=""
+                >
+
+            </div>
+
+
+            <div class="generated-info">
+
+                <div
+                    class="generated-name"
+                    id="generatedName"
+                >
+                    CHARACTER NAME
+                </div>
+
+
+                <div
+                    class="generated-alias"
+                    id="generatedAlias"
+                >
+                    UNKNOWN
+                </div>
+
+
+                <div class="generated-line"></div>
+
+
+                <div class="generated-details">
+
+                    <span>
+                        AGE:
+                        <b id="generatedAge">—</b>
+                    </span>
+
+                    <span>
+                        SPECIES:
+                        <b id="generatedSpecies">—</b>
+                    </span>
+
+                    <span>
+                        ALIGNMENT:
+                        <b id="generatedAlignment">—</b>
+                    </span>
+
+                    <span>
+                        THREAT:
+                        <b id="generatedThreat">50%</b>
+                    </span>
+
+                </div>
+
+
+                <div
+                    class="generated-quote"
+                    id="generatedQuote"
+                >
+                    "..."
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
